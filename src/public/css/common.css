@@ -1,0 +1,71 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    background-color: #ffffff;
+    border-bottom: 1px solid #999;
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 10px 15px;
+    max-width: 1230px;
+}
+
+.header__logo {
+    font-family: Noto Serif JP, "HGSｺﾞｼｯｸM", sans-serif;
+    font-size: 40px;
+    color: #d2b48c;
+    text-decoration: none;
+}
+
+.header__nav {
+    position: absolute;
+    top: 20px;
+    right: 100px;
+    text-align: center;
+}
+
+.header__nav--link {
+    display: block;
+    width: 80px;
+    padding: 5px 0;
+    font-size: 15px;
+    color: #d2b48c;
+    background-color: whitesmoke;
+    border: 1px solid rgb(176, 176, 176);
+    text-decoration: none;
+}
+
+.logout__form {
+    display: inline-block;
+    margin: 0;
+}
+
+.logout__form button {
+    border: 1px solid rgb(176, 176, 176);
+    cursor: pointer;
+    font-size: inherit;
+}
+
+
+body {
+    background-color: #ffffff;
+    color: #d2b48c;
+    font-family: sans-serif;
+    margin: 0 0;
+    padding: 0;
+}
+
+
+.page__title {
+    margin: 40px auto;
+}
+
+.page__title--text {
+    font-family: Noto Serif JP, "HGSｺﾞｼｯｸM", sans-serif;
+    font-size: 30px;
+    color: #d2b48c;
+    text-align: center;
+}

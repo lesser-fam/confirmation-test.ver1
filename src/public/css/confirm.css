@@ -1,0 +1,63 @@
+#confirm__page {
+    max-width: 1230px;
+    margin: 0 auto;
+}
+
+
+.submit__form {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+.submit__form table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid rgb(208, 204, 204);
+}
+
+.submit__form th,
+td {
+    border: 1px solid rgb(208, 204, 204);
+    padding: 15px 50px;
+    height: 45px;
+    text-align: left;
+}
+
+.submit__form th {
+    width: 30%;
+    color: white;
+    background-color: rgb(188, 160, 140);
+}
+
+.submit__form td {
+    width: 70%;
+}
+
+.button__area {
+    text-align: center;
+    margin: 40px auto;
+    width: 100%;
+}
+
+.submit__button,
+.modify__button {
+    display: inline-block;
+    cursor: pointer;
+    width: 140px;
+    border: none;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+
+.submit__button {
+    color: white;
+    background-color: rgb(146, 92, 54);
+    margin: 0 20px 0 150px;
+}
+
+.modify__button {
+    color: #d2b48c;
+    background: none;
+    text-decoration: underline;
+}

@@ -1,0 +1,118 @@
+#create__page {
+    max-width: 1230px;
+    margin: 0 auto;
+}
+
+
+.create__form {
+    width: 80%;
+    margin: 0 auto;
+    font-size: 20px;
+}
+
+.create__form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.create__form th,
+td {
+    padding: 15px 0;
+}
+
+.create__form th {
+    width: 37%;
+    text-align: left;
+    vertical-align: top;
+}
+
+.create__form td {
+    width: 63%;
+}
+
+.input__area {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input__area.double {
+    gap: 40px;
+}
+
+.input__area.triple {
+    gap: 20px;
+}
+
+.input__text {
+    width: 100%;
+    height: 45px;
+    padding: 3px 25px;
+    border: none;
+    font-size: 18px;
+    background-color: whitesmoke;
+}
+
+.input__text.tel {
+    text-align: center;
+}
+
+.input__radio {
+    margin-right: 15%;
+}
+
+.input__radio[type="radio"] {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+.select__area {
+    width: 50%;
+    position: relative;
+    display: inline-block;
+}
+
+.input__text.category {
+    appearance: none;
+    padding-right: 24px;
+}
+
+.arrow {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: rgb(158, 104, 56);
+}
+
+.textarea {
+    height: 150px;
+    padding-top: 15px;
+}
+
+.required {
+    color: red;
+    margin-left: 3px;
+}
+
+.contact__button {
+    display: block;
+    margin: 10px auto;
+    width: 17%;
+    height: 50px;
+    background-color: rgb(139, 113, 70);
+    padding: 5px 20px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+}
+
+
+.form__error {
+    width: 100%;
+    padding: 5px 30px;
+    color: #842029;
+    background-color: #f8d7da;
+}

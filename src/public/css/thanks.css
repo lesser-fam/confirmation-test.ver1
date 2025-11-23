@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Noto Serif JP, "HGSｺﾞｼｯｸM", sans-serif;
+}
+
+#thanks__page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    background-color: white;
+}
+
+.page__bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 18vw;
+    color: rgba(131, 113, 100, 0.1);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.thanks__content {
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.thanks__content--text {
+    margin-top: 50px;
+    font-size: 26px;
+    font-weight: bold;
+    font-family: "HGSｺﾞｼｯｸM", sans-serif;
+    color: rgb(146, 92, 54);
+}
+
+.thanks__button {
+    width: 120px;
+    height: 35px;
+    margin: 0 auto;
+    text-decoration: none;
+    background-color: rgb(146, 92, 54);
+
+}
+
+.thanks__button--submit {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
